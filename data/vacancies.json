@@ -1,32 +1,5 @@
 {
  "byDistrict": {
-  "Alna": {
-   "Barneslottet barnehage": {
-    "fra": "november",
-    "o": 1,
-    "u": 0
-   },
-   "Furustien barnehage": {
-    "fra": "desember",
-    "o": 0,
-    "u": 1
-   },
-   "Gransletta barnehage": {
-    "fra": "desember",
-    "o": 1,
-    "u": 0
-   },
-   "Lohøgda barnehage": {
-    "fra": "november",
-    "o": 1,
-    "u": 0
-   },
-   "Lutvannskollen barnehage": {
-    "fra": "november",
-    "o": 0,
-    "u": 2
-   }
-  },
   "Grorud": {
    "Ammerudenga barnehage": {
     "o": 7,
@@ -147,11 +120,6 @@
   }
  },
  "byId": {
-  "0": {
-   "fra": "november",
-   "o": 1,
-   "u": 0
-  },
   "163": {
    "o": 7,
    "u": 0
@@ -171,26 +139,6 @@
   "182": {
    "o": 2,
    "u": 3
-  },
-  "19": {
-   "fra": "november",
-   "o": 1,
-   "u": 0
-  },
-  "2": {
-   "fra": "desember",
-   "o": 0,
-   "u": 1
-  },
-  "20": {
-   "fra": "november",
-   "o": 0,
-   "u": 2
-  },
-  "4": {
-   "fra": "desember",
-   "o": 1,
-   "u": 0
   },
   "410": {
    "o": 7,
@@ -278,13 +226,10 @@
  "seen": {
   "07014b000fbfb441": "2026-11-16",
   "0aa1ac1a90389b94": "2026-11-16",
-  "0c96e4ac5eddde0d": "2026-11-28",
   "20e49c0871a999b1": "2026-11-16",
   "2a4dc1db187d35ce": "2026-11-16",
   "2b49a19f48745807": "2026-11-16",
   "2f31d6fc611b008a": "2026-11-16",
-  "2fe7ae688ae648bf": "2026-11-16",
-  "3de8ce2b3864799b": "2026-11-28",
   "3dea82919a93bb5b": "2026-11-16",
   "42b14deca4231031": "2026-11-16",
   "48bfcfbea00b6a86": "2026-11-16",
@@ -300,10 +245,8 @@
   "93be030b1f1079a2": "2026-11-16",
   "946188a7a3b45d30": "2026-11-16",
   "9644ddabc3d0883a": "2026-11-16",
-  "9b0f4e631a173561": "2026-11-16",
   "a9ee1e6db4ed9b7e": "2026-11-16",
   "aefcc78863a961ee": "2026-11-16",
-  "b1e48993a7d7b813": "2026-11-16",
   "baa79072b5ac4a6f": "2026-11-16",
   "c083e9aa4d3b780a": "2026-11-16",
   "c699522ff0e83300": "2026-11-16",
@@ -314,5 +257,5 @@
   "Fossumenga og Fossumhagen barnehage",
   "Solbakken barnehage SA"
  ],
- "updated": "2026-12-08T06:10:31"
+ "updated": "2026-12-09T17:43:09"
 }
