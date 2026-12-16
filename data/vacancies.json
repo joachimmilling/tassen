@@ -85,10 +85,6 @@
     "o": 6,
     "u": 7
    },
-   "Solbakken barnehage SA": {
-    "o": 0,
-    "u": 2
-   },
    "Taranrød barnehage": {
     "o": 2,
     "u": 1
@@ -231,7 +227,6 @@
   "72712638565151f7": "2026-11-16",
   "771565c8082de88a": "2026-11-16",
   "79ce0d7a3aeb0391": "2026-11-16",
-  "93a1a771af03cc99": "2026-11-16",
   "93be030b1f1079a2": "2026-11-16",
   "946188a7a3b45d30": "2026-11-16",
   "9644ddabc3d0883a": "2026-11-16",
@@ -245,8 +240,7 @@
  },
  "source": "https://github.com/torkilv/ledige-barnehageplasser-oslo",
  "unmatched": [
-  "Fossumenga og Fossumhagen barnehage",
-  "Solbakken barnehage SA"
+  "Fossumenga og Fossumhagen barnehage"
  ],
- "updated": "2026-12-14T18:20:25"
+ "updated": "2026-12-15T14:15:47"
 }
