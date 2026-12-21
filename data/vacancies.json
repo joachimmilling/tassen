@@ -1,55 +1,21 @@
 {
  "byDistrict": {
-  "Grorud": {
-   "Ammerudenga barnehage": {
-    "o": 7,
-    "u": 0
-   },
-   "Ammerudgrenda barnehage": {
-    "o": 1,
-    "u": 0
-   },
-   "Ammerudlia barnehage": {
-    "o": 2,
-    "u": 0
-   },
-   "Ravnkollen barnehage": {
-    "o": 5,
-    "u": 4
-   },
-   "Tjernveien barnehage": {
-    "o": 2,
-    "u": 3
-   }
-  },
   "Stovner": {
-   "Fossumenga og Fossumhagen barnehage": {
-    "o": 4,
-    "u": 0
-   },
    "Karen Aasumb barnehage": {
-    "o": 7,
+    "o": 4,
     "u": 0
    },
    "Stovnerfaret barnehage": {
     "o": 4,
     "u": 0
    },
-   "Vestliberget barnehage": {
-    "o": 0,
-    "u": 1
-   },
    "Vestlikollen barnehage": {
-    "o": 1,
-    "u": 4
+    "o": 2,
+    "u": 2
    },
    "Vestliskogen barnehage": {
-    "o": 6,
+    "o": 5,
     "u": 4
-   },
-   "Vestlisvingen barnehage": {
-    "o": 0,
-    "u": 2
    }
   },
   "Søndre Nordstrand": {
@@ -108,49 +74,21 @@
   }
  },
  "byId": {
-  "163": {
-   "o": 7,
-   "u": 0
-  },
-  "164": {
-   "o": 1,
-   "u": 0
-  },
-  "166": {
-   "o": 2,
-   "u": 0
-  },
-  "177": {
-   "o": 5,
-   "u": 4
-  },
-  "182": {
-   "o": 2,
-   "u": 3
-  },
   "410": {
-   "o": 7,
+   "o": 4,
    "u": 0
   },
   "414": {
    "o": 4,
    "u": 0
   },
-  "419": {
-   "o": 0,
-   "u": 1
-  },
   "420": {
-   "o": 1,
-   "u": 4
+   "o": 2,
+   "u": 2
   },
   "422": {
-   "o": 6,
+   "o": 5,
    "u": 4
-  },
-  "424": {
-   "o": 0,
-   "u": 2
   },
   "428": {
    "o": 2,
@@ -204,34 +142,24 @@
   }
  },
  "seen": {
-  "07014b000fbfb441": "2026-11-16",
   "0e2bea00a89409bd": "2026-12-11",
   "1909586c646387ca": "2026-12-11",
+  "1c185df3fd6897a7": "2026-12-21",
   "20e49c0871a999b1": "2026-11-16",
   "2a4dc1db187d35ce": "2026-11-16",
-  "2b49a19f48745807": "2026-11-16",
-  "2f31d6fc611b008a": "2026-11-16",
-  "3dea82919a93bb5b": "2026-11-16",
-  "42b14deca4231031": "2026-11-16",
   "5d483f1c566bd526": "2026-11-16",
   "679544239bdfbce3": "2026-11-16",
   "71b7b2483b583c50": "2026-11-16",
   "72712638565151f7": "2026-11-16",
   "771565c8082de88a": "2026-11-16",
   "79ce0d7a3aeb0391": "2026-11-16",
-  "93be030b1f1079a2": "2026-11-16",
-  "946188a7a3b45d30": "2026-11-16",
-  "9644ddabc3d0883a": "2026-11-16",
+  "a60e54cb4d20032e": "2026-12-21",
   "a9ee1e6db4ed9b7e": "2026-11-16",
-  "aefcc78863a961ee": "2026-11-16",
   "baa79072b5ac4a6f": "2026-11-16",
-  "c083e9aa4d3b780a": "2026-11-16",
   "d405b7dc0a27145d": "2026-12-11",
-  "e7f336cc4f8ab5f9": "2026-11-16"
+  "f98929031c2eb3f6": "2026-12-21"
  },
  "source": "https://github.com/torkilv/ledige-barnehageplasser-oslo",
- "unmatched": [
-  "Fossumenga og Fossumhagen barnehage"
- ],
- "updated": "2026-12-21T08:23:38"
+ "unmatched": [],
+ "updated": "2026-12-21T18:03:12"
 }
