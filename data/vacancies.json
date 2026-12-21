@@ -57,10 +57,6 @@
     "o": 2,
     "u": 0
    },
-   "Brennastubben familiebarnehage AS": {
-    "o": 0,
-    "u": 1
-   },
    "Christiania Barnehave Bjørndal": {
     "o": 3,
     "u": 0
@@ -160,10 +156,6 @@
    "o": 2,
    "u": 0
   },
-  "431": {
-   "o": 0,
-   "u": 1
-  },
   "432": {
    "o": 3,
    "u": 0
@@ -234,7 +226,6 @@
   "aefcc78863a961ee": "2026-11-16",
   "baa79072b5ac4a6f": "2026-11-16",
   "c083e9aa4d3b780a": "2026-11-16",
-  "c699522ff0e83300": "2026-11-16",
   "d405b7dc0a27145d": "2026-12-11",
   "e7f336cc4f8ab5f9": "2026-11-16"
  },
@@ -242,5 +233,5 @@
  "unmatched": [
   "Fossumenga og Fossumhagen barnehage"
  ],
- "updated": "2026-12-20T15:30:02"
+ "updated": "2026-12-21T08:23:38"
 }
